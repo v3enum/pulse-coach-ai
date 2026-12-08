@@ -1,0 +1,14 @@
+{
+  "name": "Pulse Coach AI",
+  "short_name": "Pulse Coach",
+  "description": "Allenamento, nutrizione e progressi in un'unica app.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b18",
+  "theme_color": "#0b0d1b",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}
+  ]
+}
